@@ -8,6 +8,10 @@
   A glassmorphic desktop OS simulation built with <strong>Tauri v2 (Rust) + React + TypeScript + Vite + Python</strong>.
 </p>
 
+<p align="center">
+  Developed by <strong>Samuel Fadairo</strong>
+</p>
+
 > **Disclaimer:** Independent concept project — **not affiliated with Microsoft**.
 
 ---
